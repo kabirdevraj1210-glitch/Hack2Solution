@@ -1,0 +1,6 @@
+{
+  "name": "PennyWise",
+  "description": "AI-Powered Expense Tracker with financial insights, budget warnings, pattern detection, and Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
